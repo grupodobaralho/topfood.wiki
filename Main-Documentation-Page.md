@@ -1,7 +1,5 @@
 # Welcome to the topfood wiki!
 
-## Access the Documentation Below:
-
 [FRAME](https://docs.google.com/document/d/1LxFWG0C988GfrmrRgMDyjOzXOlzJagu9K2JNSjngzVk/edit?usp=sharing)
 
 [Story Mapping](https://drive.google.com/file/d/1cvZHAlL9c6_aqzO-e-dWcWlPD4ZXgbJO/view?usp=sharing)
