@@ -10,6 +10,6 @@
 
 [DB - Logic Model](https://drive.google.com/file/d/1bWUIIJpH3XwNoJupPP2bGH-7oMcns8jl/view?usp=sharing)
 
-[CASE Tool (Atash)](https://drive.google.com/file/d/1pCj7ALB4aykMc7yQZgGrAt5YIftnurYN/view?usp=sharing)
+[CASE Tool (Astah)](https://drive.google.com/file/d/1pCj7ALB4aykMc7yQZgGrAt5YIftnurYN/view?usp=sharing)
 
 [Links and Notes](https://docs.google.com/document/d/1pSUU7HGffvzDGILmakcNqsE6ToD5ltrgB5apeGjgsP0/edit?usp=sharing)
